@@ -1,0 +1,56 @@
+[
+  {
+    "id": "1",
+    "title": "Smart Inventory",
+    "category": "Product",
+    "icon": "box",
+    "description": "Role-based barcode and smart inventory management system designed specifically for SMEs to streamline stock, operations, and efficiency.",
+    "linkText": "Get in Touch",
+    "linkUrl": "#contact"
+  },
+  {
+    "id": "2",
+    "title": "DocSmart",
+    "category": "Product",
+    "icon": "file",
+    "description": "Intelligent document management and automation platform to organize, digitize, and streamline business workflows effortlessly.",
+    "linkText": "Get in Touch",
+    "linkUrl": "#contact"
+  },
+  {
+    "id": "3",
+    "title": "Crown Comfort",
+    "category": "Product",
+    "icon": "sparkles",
+    "description": "Smart comfort and lifestyle solution crafted for superior quality, reliability, and everyday excellence.",
+    "linkText": "Get in Touch",
+    "linkUrl": "#contact"
+  },
+  {
+    "id": "4",
+    "title": "App Development",
+    "category": "Service",
+    "icon": "users",
+    "description": "Custom iOS, Android, and cross-platform mobile applications engineered for smooth performance, intuitive UX, and scale.",
+    "linkText": "Get in Touch",
+    "linkUrl": "#contact"
+  },
+  {
+    "id": "5",
+    "title": "Web Development",
+    "category": "Service",
+    "icon": "code",
+    "description": "Modern, high-converting websites, dashboards, and full-stack web platforms built with clean architecture and speed.",
+    "linkText": "Get in Touch",
+    "linkUrl": "#contact"
+  },
+  {
+    "id": "6",
+    "title": "All Tech Works",
+    "category": "Service",
+    "icon": "shield",
+    "description": "End-to-end technology solutions including cloud setup, API integrations, workflow automation, and ongoing technical support.",
+    "linkText": "Get in Touch",
+    "linkUrl": "#contact"
+  }
+]
